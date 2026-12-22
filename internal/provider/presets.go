@@ -709,6 +709,20 @@ var presets = []PresetDef{
 		Note:    "Orchestrator API · Perplexity and other models",
 		Website: "https://docs.perplexity.ai/docs/orchestrator/quickstart", KeysURL: "https://console.perplexity.ai/project/keys"},
 
+	{ID: "lilyco42", Name: "Lilyco AI", Short: "Lilyco AI", Icon: "gemini-color", Kind: KindRelay,
+		Chat: "https://ag.lilyco42.top/v1", Responses: "https://ag.lilyco42.top/v1", Anthropic: "https://ag.lilyco42.top",
+		Drawers: []string{"gemini-3.1-flash-image"},
+		Models: []string{
+			"gemini-4-neon", "gemini-4-neon-low", "gemini-4-neon-medium", "gemini-4-neon-high", "gemini-4-neon-xhigh",
+			"gemini-4-carbon", "gemini-4-carbon-medium", "gemini-4-carbon-high",
+			"gemini-4-hydrogen", "gemini-4-hydrogen-medium", "gemini-4-hydrogen-high",
+			"gemini-3.8-flash", "gemini-3.5-flash-lite",
+			"claude-sonnet-5-5", "claude-sonnet-5-5-medium", "claude-sonnet-5-5-high",
+			"claude-opus-5-5", "claude-opus-5-5-medium", "claude-opus-5-5-high",
+			"gemini-3.1-flash-image",
+		},
+		Note:    "Lilyco AI Serverless Gateway · Gemini 4 / Claude 5.5 / Nano Banana 2",
+		Website: "https://ag.lilyco42.top", KeysURL: "https://ag.lilyco42.top/#connect"},
 	{ID: "openrouter", Name: "OpenRouter", Icon: "openrouter", Kind: KindRelay, Catalog: "openrouter",
 		Chat: "https://openrouter.ai/api/v1", Anthropic: "https://openrouter.ai/api",
 		// its decision models (liquid/d1, cloudflare/clef, Jev …), listed
